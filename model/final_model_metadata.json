@@ -1,0 +1,28 @@
+{
+    "model": "XGBoost",
+    "calibration": "isotonic",
+    "calibration_cv": 5,
+    "n_estimators": 300,
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "feature_count": 2767,
+    "training_rows": 1000,
+    "target": "Ampicillin_label",
+    "label_mapping": {
+        "S": 0,
+        "R": 1
+    },
+    "internal_sanity_check": {
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "brier_score": 0.002527516064868874,
+        "log_loss": 0.01797129303533964
+    },
+    "note": "Internal sanity-check metrics are not independent test-set performance and must not be reported as such."
+}
